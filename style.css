@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body {
+    background-color: #fefefe;
+    padding: 35px;
+    color: #444;
+}
+h2 {
+    color: #5b21b6;
+    margin-bottom: 12px;
+}
+form {
+    background-color: #fdf4ff;
+    padding: 22px;
+    width: 420px;
+    border-radius: 12px;
+    border: 1px solid #e9d5ff;
+    margin-bottom: 25px;
+}
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 9px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #d8b4fe;
+    background-color: #fff;
+}
+input:focus {
+    outline: none;
+    border-color: #a855f7;
+}
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background-color: #a855f7;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #9333ea;
+}
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #e9d5ff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+th {
+    background-color: #ede9fe;
+    color: #5b21b6;
+    padding: 12px;
+    text-align: left;
+}
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ede9fe;
+}
+tr:hover {
+    background-color: #faf5ff;
+}
+a {
+    color: #7c3aed;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover {
+    text-decoration: underline;
+}
+hr {
+    border: none;
+    height: 1px;
+    background-color: #e9d5ff;
+    margin: 25px 0;
+}
+@media (max-width: 600px) {
+    form {
+        width: 100%;
+    }
+
+    table, th, td {
+        font-size: 13px;
+    }
+}
